@@ -1,3 +1,28 @@
+# 2018-04-14
+## Vad har jag gjort idag?
++ Designat header
++ Filmat tåg
++ Lagt in tåg som bakgrundsvideo
++ Lagt in overlay på bakgrundsvideon
++ Skapat undersidor
+## Vad var svårt?
++ Att css inte har en background-video-regel. Detta betyder att overlayen (det mörka) och själva videon är två olika element som måste samarbeta med varann för att det ska se bra ut.
++ Få videon att passa
+## Vad gör jag nästa gång?
++ Jobbar vidare på header
++ Kollar på hur jag skulle kunna implementera sidan med tåg
+
+# 2018-04-13
+## Vad har jag gjort idag?
++ Planerat layout för sidorna
++ Skapat ett github-repo
+## Vad var svårt?
++ Att få ned saker på papper så att de både passar mina förväntningar och är genomförbara.
+## Vad gör jag nästa gång?
++ Börjar på sidan
+
+--------MALL----------
+
 # 2018-04-xx
 ## Vad har jag gjort idag?
 ## Vad var svårt?
