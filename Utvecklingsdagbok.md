@@ -1,3 +1,12 @@
+# 2018-04-15
+## Vad har jag gjort idag?
++ Animerat texten på index
++ Lagt till media query
+## Vad var svårt?
++ Hade ingen erfarenhet med animationer så keyframes var lite huvudbry
+## Vad gör jag nästa gång?
++ Börja på mobil-index
+
 # 2018-04-14
 ## Vad har jag gjort idag?
 + Designat header
