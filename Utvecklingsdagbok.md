@@ -1,3 +1,11 @@
+# 2018-04-16
+## Vad har jag gjort idag?
++ Gjort trains.html och valt vilka tåg som ska vara med.
+## Vad var svårt?
++ Grid-systemet beter sig konstigt och lägger till scrollbars där de inte borde finnas. När man lägger till padding-top på sidan så blir den helt plötsligt bredare också, vilket resulterar i sidescrolling.
+## Vad gör jag nästa gång?
++ Börja på de individuella tågens sidor samt kolla på hur man ska få bort sidescrolling.
+
 # 2018-04-15
 ## Vad har jag gjort idag?
 + Animerat texten på index
