@@ -1,3 +1,14 @@
+# 2018-04-20
+## Vad har jag gjort idag?
++ Färdigställt skiss och skrivit planering.
++ Skapat sidan för de individuella tågen, grid, bilder mm.
+## Vad var svårt?
++ Tänka ut ett färdigt grid.
++ Centrera griddet.
+## Vad gör jag nästa gång?
++ Skapa fler sidor för individuella tåg.
++ Försöka centrera gridden.
+
 # 2018-04-16
 ## Vad har jag gjort idag?
 + Gjort trains.html och valt vilka tåg som ska vara med.
