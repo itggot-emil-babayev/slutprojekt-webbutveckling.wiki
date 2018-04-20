@@ -1,4 +1,3 @@
-# Planera mera
 
 ## 1. Idébeskrivning
 Sidan skall vara en informationssida om tåg. Det skall finnas ett urval av tåg som man kan läsa om.
@@ -10,6 +9,9 @@ Sidan skall vara en informationssida om tåg. Det skall finnas ett urval av tåg
 + En Om-sida som skall presentera sidans skapare.
 
 ## 2. Skisser
+![Bild 1](https://raw.githubusercontent.com/itggot-emil-babayev/slutprojekt-webbutveckling/master/project/misc/skisser/IMG_0608.JPG "Bild 1")
+![Bild 2](https://raw.githubusercontent.com/itggot-emil-babayev/slutprojekt-webbutveckling/master/project/misc/skisser/IMG_0609.JPG "Bild 2")
+![Bild 3](https://raw.githubusercontent.com/itggot-emil-babayev/slutprojekt-webbutveckling/master/project/misc/skisser/IMG_0610.JPG "Bild 3")
 
 ## 3. Domscripts
 På sidan kommer man kunna återfinna domskript på ett ställe, nämligen menyn för mobilsidan. Där skall man kunna öppna och stänga menyn med hjälp av ett javascript.
