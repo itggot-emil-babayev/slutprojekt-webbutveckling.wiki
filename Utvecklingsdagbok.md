@@ -1,8 +1,16 @@
 # 2018-04-27, lektion
 ## Vad har jag gjort idag?
++ Laddade upp bilden
++ Började anpassa mobilsidorna
++ Blev frustrerad.
 ## Vad var svårt?
 + Att få bakgrunden att passa över hela sidans innehåll, inte bara höjden på sidan
++ När jag designade om headern för mobil försvann länk-funktionaliteten. Vet inte hur jag skall lösa detta. Fenomenet uppstår endast på index.html.
++ Göra om allt jag gjort i desktop till mobil kräver lite eftertanke.
 ## Vad gör jag nästa gång?
++ Fortsätter mobilanpassningen.
++ Löser länkproblemet.
++ Påbörjar bakgrundsbilden.
 
 # 2018-04-27, förmiddag
 ## Vad har jag gjort idag?
