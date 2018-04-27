@@ -1,3 +1,13 @@
+# 2018-04-26
+## Vad har jag gjort idag?
++ Skapat de individuella tågens sidor (bilder, layout)
++ Centrerat gridden
+## Vad var svårt?
++ Vettig information om tågen
++ Att se till att grid-elementet är centrerat och förskjutet medan man behåller layout och inte överskrider sidans bredd.
+## Vad gör jag nästa gång?
++ Fyller ut
+
 # 2018-04-20
 ## Vad har jag gjort idag?
 + Färdigställt skiss och skrivit planering.
