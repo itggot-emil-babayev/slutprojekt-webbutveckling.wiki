@@ -1,3 +1,18 @@
+# 2018-04-27, lektion
+## Vad har jag gjort idag?
+## Vad var svårt?
+## Vad gör jag nästa gång?
+
+# 2018-04-27, förmiddag
+## Vad har jag gjort idag?
++ Skrivit min om-sida
++ Färdigställt tågens info
+## Vad var svårt?
++ Hitta vettig info om mig själv
+## Vad gör jag nästa gång?
++ Finslipar, hittar en bra bild på mig själv
++ Gör en fin bakgrundsbild i PS
+
 # 2018-04-26
 ## Vad har jag gjort idag?
 + Skapat de individuella tågens sidor (bilder, layout)
@@ -6,7 +21,8 @@
 + Vettig information om tågen
 + Att se till att grid-elementet är centrerat och förskjutet medan man behåller layout och inte överskrider sidans bredd.
 ## Vad gör jag nästa gång?
-+ Fyller ut
++ Fyller ut med information om tågen
++ Skapar en om-sida
 
 # 2018-04-20
 ## Vad har jag gjort idag?
