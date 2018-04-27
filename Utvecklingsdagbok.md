@@ -1,6 +1,7 @@
 # 2018-04-27, lektion
 ## Vad har jag gjort idag?
 ## Vad var svårt?
++ Att få bakgrunden att passa över hela sidans innehåll, inte bara höjden på sidan
 ## Vad gör jag nästa gång?
 
 # 2018-04-27, förmiddag
