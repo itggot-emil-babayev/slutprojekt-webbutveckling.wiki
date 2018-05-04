@@ -1,3 +1,12 @@
+# 2018-05-04
+## Vad har jag gjort idag?
++ Gjort färdigt mobilsidorna (js-meny).
++ Löst länkproblemet.
+## Vad var svårt?
++ Att inse att det låg saker ovanpå min header.
+## Vad gör jag nästa gång?
++ Inser att jag måste jobba i photoshop och tar med mig en mus.
+
 # 2018-04-27, lektion
 ## Vad har jag gjort idag?
 + Laddade upp bilden
@@ -86,7 +95,7 @@
 
 --------MALL----------
 
-# 2018-04-xx
+# 2018-05-xx
 ## Vad har jag gjort idag?
 ## Vad var svårt?
 ## Vad gör jag nästa gång?
