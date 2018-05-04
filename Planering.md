@@ -3,7 +3,7 @@
 Sidan skall vara en informationssida om tåg. Det skall finnas ett urval av tåg som man kan läsa om.
 
 #### Sidan skall innehålla:
-+ En startsida med en bakgrundsvideo (bild på mobil) på ett tåg. Sidan skall ha en header, main med videon och en footer med lite information.
++ En startsida med en bakgrundsvideo (bild på mobil) på ett tåg. Sidan skall ha en header, main med videon ~~och en footer med lite information~~.
 + Ett bildgalleri / en menysida där man kan välja vilket tåg man vill läsa mer om. Bakgrundsbilden skall vara tåg som är ps:ade på en rymd-bakgrund.
 + Varje tåg skall ha en informationssida, med huvudpunkter om tåget samt en stor bild på det.
 + En Om-sida som skall presentera sidans skapare.
