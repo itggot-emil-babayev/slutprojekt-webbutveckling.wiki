@@ -1,3 +1,14 @@
+# 2018-05-18
+## Vad har jag gjort idag?
++ Photoshoppat! Äntligen fick jag tummen ur!
++ Vidare finjusteringar på mobilsidan.
+## Vad var svårt?
++ Att komma igång med PS. Var lite ringrostig så det krävdes lite arbete.
++ Att hitta Transform-verktyget.
+## Vad gör jag nästa gång?
++ Vidare finjusteringar.
++ Kanske ger mig på att animera mobil-menyn. Om det inte fungerar så skiter jag i det faktiskt.
+
 # 2018-05-04
 ## Vad har jag gjort idag?
 + Gjort färdigt mobilsidorna (js-meny).
