@@ -1,3 +1,15 @@
+# 2018-05-23
+## Vad har jag gjort idag?
++ Animerat menyn!
++ Finpolerat lite
+## Vad var svårt?
++ Att inse vart jag skulle placera min transition.
++ Att tro på mig själv.
+## Vad gör jag nästa gång?
++ Polerar
++ Spelar in film
++ Lämnar in
+
 # 2018-05-18
 ## Vad har jag gjort idag?
 + Photoshoppat! Äntligen fick jag tummen ur!
