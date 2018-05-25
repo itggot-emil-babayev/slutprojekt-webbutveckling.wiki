@@ -1,3 +1,14 @@
+# 2018-05-25
+## Vad har jag gjort idag?
++ Dubbelkollat allt.
++ Minifierat och fixat felen som uppstod vid minifiering.
++ Spelat in min film.
++ Lämnat in.
+## Vad var svårt?
++ JS-minify.
+## Vad gör jag nästa gång?
++ Inget! Färdig!
+
 # 2018-05-23
 ## Vad har jag gjort idag?
 + Animerat menyn!
